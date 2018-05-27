@@ -8,6 +8,7 @@ Below you will find a list of needed dependencies you will most likely need to i
 * `unistd.h`
 * `ctype.h`
 
-#### Other - Dependcies
+#### Bash - Dependcies
 
 * `sha512sum`
+* `sqlite3`
