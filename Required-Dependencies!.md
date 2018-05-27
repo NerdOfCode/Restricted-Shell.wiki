@@ -1,6 +1,6 @@
 Below you will find a list of needed dependencies you will most likely need to install in order for this shell to be fully functional! The list:
 
-#### C - Dependcies
+#### C - Dependencies
 
 * `stdlib.h`
 * `stdio.h`
@@ -8,7 +8,9 @@ Below you will find a list of needed dependencies you will most likely need to i
 * `unistd.h`
 * `ctype.h`
 
-#### Bash - Dependcies
+#### Bash - Dependencies
 
 * `sha512sum`
+
+#### Other - Dependencies
 * `sqlite3`
