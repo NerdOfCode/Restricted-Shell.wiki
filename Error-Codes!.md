@@ -8,3 +8,7 @@ xxxx
 xxxx
 
 1002 --> Missing Log File (`"/Logs/user.log"`)
+
+xxxx
+
+1003 --> User tried to access this shell's files while in the shell!
