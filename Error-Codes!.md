@@ -11,4 +11,6 @@ xxxx
 
 xxxx
 
-1003 --> User tried to access this shell's files while in the shell!
+xxxx
+
+1004 --> User tried to access this shell's files while in the shell! ILLEGAL!
