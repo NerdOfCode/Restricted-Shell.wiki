@@ -9,7 +9,7 @@ xxxx
 
 1002 --> Missing Log File (`"/Logs/user.log"`)
 
-xxxx
+1003 --> Missing Alias File (Default: `"/home/user/.r-shell/r-shell_alias"`)
 
 xxxx
 
