@@ -14,3 +14,5 @@ xxxx
 xxxx
 
 1004 --> User tried to access this shell's files while in the shell! ILLEGAL!
+
+2001 --> Missing `readlink` dependency bash
