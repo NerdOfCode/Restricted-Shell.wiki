@@ -7,7 +7,7 @@ xxxx
 
 xxxx
 
-1002 --> Missing Log File (`"/Logs/user.log"`)
+1002 --> Missing Log Directory (`mkdir ~/.r-shell`)
 
 1003 --> Missing Alias File (Default: `"/home/user/.r-shell/r-shell_alias"`)
 
