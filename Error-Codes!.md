@@ -5,7 +5,7 @@ This shell has been designed to release an error code when and wherever an error
 #### List
 xxxx
 
-xxxx
+1001 --> Missing `CWD` file
 
 1002 --> Missing Log Directory (`mkdir ~/.r-shell`)
 
