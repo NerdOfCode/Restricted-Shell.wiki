@@ -13,7 +13,7 @@ xxxx
 
 xxxx
 
-1004 --> User tried to access this shell's files while in the shell! ILLEGAL!
+1004 --> User tried to access or remove this shell's files while in the shell! ILLEGAL!
 
 
 ***
