@@ -15,6 +15,7 @@ xxxx
 
 1004 --> User tried to access or remove this shell's files while in the shell! ILLEGAL!
 
+1005 --> Platform does not conform to the convention of "/home/logged_in_user/" on Linux! Oof!
 
 ***
 
