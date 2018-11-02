@@ -11,6 +11,6 @@ Below you will find a list of needed dependencies you will most likely need to i
 
 #### Bash - Dependencies
 
-* `sha512sum`
+* `readlink`
 
 #### Other - Dependencies
